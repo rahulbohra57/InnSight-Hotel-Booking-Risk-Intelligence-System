@@ -11,7 +11,7 @@ with open('transformer.joblib','rb') as file:
 with open('final_model.joblib','rb') as file:
     model = joblib.load(file)
 
-st.title('INN HOTEL GROUP')
+st.title('InnSight – Hotel Booking Risk Intelligence System')
 st.header(':blue[This application will predict the chances of booking cancellation]')
 
 # Lets Take input from the user
